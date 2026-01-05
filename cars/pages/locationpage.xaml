@@ -1,0 +1,24 @@
+﻿<Page x:Class="cars.pages.locationpage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Location">
+
+    <Grid Background="LightGray">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="10">
+
+            <!-- Bouton Retour -->
+            <Button Content="← Retour" Width="80" Height="30" Click="Retour_Click" Margin="0,0,0,20"/>
+
+            <TextBlock x:Name="catNom" FontSize="20" FontWeight="Bold" Margin="0,0,0,10"/>
+            <TextBlock x:Name="catPrix" Margin="0,0,0,20"/>
+
+            <TextBlock Text="Nombre de jours :" Margin="0,0,0,5"/>
+            <TextBox x:Name="joursTextBox" Margin="0,0,0,10"/>
+
+            <Button Content="Louer" Click="Louer_Click" Background="Green" Foreground="White" Height="30" Margin="0,0,0,10"/>
+            <Button Content="Retourner" Click="Retourner_Click" Background="Red" Foreground="White" Height="30"/>
+
+            <TextBlock x:Name="resultatText" FontWeight="Bold" Margin="0,20,0,0"/>
+        </StackPanel>
+    </Grid>
+</Page>

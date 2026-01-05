@@ -1,0 +1,60 @@
+﻿<Page x:Class="cars.pages.categoriespage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Catégories">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Pour le bouton retour -->
+            <RowDefinition/>
+            <!-- Pour le contenu principal -->
+        </Grid.RowDefinitions>
+
+        <!-- Bouton Retour -->
+        <Button Content="← Retour" Width="80" Height="30" Margin="10" Click="Retour_Click"/>
+
+        <!-- Contenu des catégories -->
+        <Grid Grid.Row="1">
+            <Grid.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#FF141E30" Offset="0"/>
+                    <GradientStop Color="#FF243B55" Offset="1"/>
+                </LinearGradientBrush>
+            </Grid.Background>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Column="0" Click="Eco_Click" Margin="10"
+                    Background="#FF4CAF50" Foreground="White" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="ÉCONOMIQUE" FontSize="20" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock Text="Prix : 200 MAD / jour" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="ecoDispo" FontWeight="Bold"/>
+                </StackPanel>
+            </Button>
+
+            <Button Grid.Column="1" Click="Classic_Click" Margin="10"
+                    Background="#FFFF9800" Foreground="White" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="CLASSIQUE" FontSize="20" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock Text="Prix : 400 MAD / jour" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="classicDispo" FontWeight="Bold"/>
+                </StackPanel>
+            </Button>
+
+            <Button Grid.Column="2" Click="Premium_Click" Margin="10"
+                    Background="#FFE91E63" Foreground="White" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="PREMIUM" FontSize="20" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock Text="Prix : 800 MAD / jour" Margin="0,0,0,5"/>
+                    <TextBlock x:Name="premiumDispo" FontWeight="Bold"/>
+                </StackPanel>
+            </Button>
+        </Grid>
+    </Grid>
+</Page>

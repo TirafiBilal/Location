@@ -1,0 +1,3 @@
+Économique;5
+Classique;1
+Premium;2
